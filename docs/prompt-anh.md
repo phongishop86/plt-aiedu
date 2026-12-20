@@ -5,11 +5,12 @@ Trang web chạy được khi chưa có ảnh: chỗ thiếu ảnh hiện khung 
 ## File dùng với extension h2dev_flow (mỗi dòng `tên-file.jpg | prompt`)
 | File | Số ảnh | Khổ |
 |---|---|---|
-| `prompt-anh-trang-chu.txt` | 5 | 4:3 (ảnh cấp học), 16:9 (hero) |
+| `prompt-anh-trang-chu.txt` | 7 | 4:3 (ảnh cấp học), 16:9 (hero) |
 | `prompt-anh-thcs-16x9.txt` | 24 | 16:9 |
 | `prompt-anh-tieu-hoc-16x9.txt` | 40 | 16:9 |
 | `prompt-anh-thpt-16x9.txt` | 31 | 16:9 |
 | `prompt-anh-di-lam-16x9.txt` | 32 | 16:9 |
+| `prompt-anh-chuyen-sau-16x9.txt` | 24 | 16:9 |
 
 - Mở tab Google Flow, chọn chế độ **Tạo hình ảnh** (không phải video) và đúng tỉ lệ khung trước khi chạy.
 - File `.csv` cùng tên: bảng đối chiếu tên file, mô tả tiếng Việt, prompt đầy đủ.
