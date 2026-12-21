@@ -20,6 +20,7 @@ CAST = {
     "di-lam": "People are Vietnamese adults with East Asian features, dressed for modern Vietnamese workplaces.",
     "trang-chu": "All people are Vietnamese with East Asian features and black hair.",
     "chuyen-sau": "People are Vietnamese young people aged 16 to 30 with East Asian features: high school seniors in white school shirts, university students and young engineers in smart casual clothes, with natural proportions.",
+    "viec-lam": "People are Vietnamese adults aged 18 to 50 with East Asian features: final-year students, job seekers, young professionals, freelancers and career changers, dressed in smart casual or job-appropriate clothes, with natural adult proportions.",
 }
 ROBI = "Robi is a small round glossy orange robot mascot with big navy eyes and a tiny antenna."
 STYLE = "3D animated feature-film look, stylized characters with big expressive eyes, richly detailed environment."
@@ -142,6 +143,8 @@ if __name__ == "__main__":
     write("chuyen-sau", from_lessons(["assets/js/code-chuyen-sau.js", "assets/js/lessons-chuyen-sau.js",
                                       "assets/js/lessons-chuyen-sau-2.js"]),
           "prompt-anh-chuyen-sau.csv", "prompt-anh-chuyen-sau-16x9.txt")
+    write("viec-lam", from_lessons(["assets/js/lessons-viec-lam.js"]),
+          "prompt-anh-viec-lam.csv", "prompt-anh-viec-lam-16x9.txt")
     thcs = from_thcs_csv()
     home = [r for r in thcs if not r["img"].startswith("b")]
     lessons = [r for r in thcs if r["img"].startswith("b")]
